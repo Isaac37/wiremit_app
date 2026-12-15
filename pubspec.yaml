@@ -6,10 +6,15 @@ version: 0.1.0+1
 environment:
   sdk: ^3.14.0
 
+workspace:
+  - packages/wm_ui
+
 dependencies:
   flutter:
     sdk: flutter
   material_ui: ^1.1.0
+  wm_ui:
+    path: packages/wm_ui
 
 dev_dependencies:
   flutter_test:
