@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  analyze-and-test:
+    # Windows, because the golden PNGs were made on Windows and text
+    # renders slightly differently on Linux and macOS.
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.1   # same as local, so lints and goldens match
+          cache: true
+
+      - name: Get packages
+        run: flutter pub get
+
+      - name: Analyze
+        run: flutter analyze
+
+      - name: Test app
+        run: flutter test
+
+      - name: Test wm_ui package
+        run: flutter test
+        working-directory: packages/wm_ui

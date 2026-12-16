@@ -7,8 +7,8 @@ class Money {
   final String currency;
 
   @override
-  bool operator ==(Object o) =>
-      o is Money && o.cents == cents && o.currency == currency;
+  bool operator ==(Object other) =>
+      other is Money && other.cents == cents && other.currency == currency;
   @override
   int get hashCode => Object.hash(cents, currency);
 }
