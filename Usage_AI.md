@@ -25,6 +25,12 @@
 - **AI did:** assisted with the creation of the ci.yml file.
 
 
+## 2026-12-16: DevTools investigation
+
+- **AI did:** translated the finding i got from the devtools , performance wise.
+- **I did:** profiled on my phone, measured startup time (1,157 ms), applied each change and re-profiled, reverted both, took the three screenshots, and wrote up the result.
+
+
 
 
 

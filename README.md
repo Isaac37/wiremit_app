@@ -173,8 +173,6 @@ The card screen shows a visible 30-second countdown ("Hiding in 0:30") before ca
 
 ### Apps I aspire to match
 
-**Apps I aspire to match**
-
 - **InnBucks:** Shows the USD wallet balance upfront on the main screen with a single eye-toggle to mask it when in public, rather than hiding balances behind extra steps or fees. I mirrored that immediate balance visibility and one-tap privacy toggle on the Wiremit dashboard.
 - **Paynow (Zimswitch / EcoCash checkout):** Breaks mobile-money authorizations into clear, explicit states (request sent, waiting for PIN prompt on phone, confirmed/failed) so the user is never left guessing whether a payment hung or went through. That directly influenced how I structured `WalletStep` (`checking` → `verifying` → `adding` → `added`) with clear feedback at each stage.
 - **Wise:** During cross-border transfers and ID checks, it explains *why* verification is required before opening the camera and gives plain-language recovery tips when a document or selfie check fails instead of generic error codes—the same pattern I used in Wiremit's pre-permission explainer and liveness failure screen.
