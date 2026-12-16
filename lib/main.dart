@@ -1,16 +1,11 @@
 import 'package:material_ui/material_ui.dart';
 
-void main() {
-  runApp(const MainApp());
-}
+import 'app/app.dart';
+import 'app/services.dart';
 
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: Scaffold(body: Center(child: Text('Hello World!'))),
-    );
-  }
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  final services = Services.real();
+  await services.init(); // theme etc. before the first frame: no flicker
+  runApp(WiremitApp(services));
 }
